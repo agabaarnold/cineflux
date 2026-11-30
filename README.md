@@ -41,7 +41,7 @@
 ### Prerequisites
 
 - Node.js 22.12+ (CI runs on 22)
-- [pnpm](https://pnpm.io) 10
+- [pnpm](https://pnpm.io) 12
 - A PostgreSQL database
 - A free [TMDB API account](https://www.themoviedb.org/settings/api) (API key and read access token)
 
@@ -178,8 +178,6 @@ Provide the environment variables above on your host (Render, Fly.io, a VPS, etc
 1. Create a branch and make your change.
 2. Run `pnpm fix`, `pnpm exec tsc --noEmit`, and `pnpm test`.
 3. Open a pull request. CI must pass.
-
-A lint-staged hook runs Ultracite on staged files at commit time.
 
 ## Acknowledgements
 
