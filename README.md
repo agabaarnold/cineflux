@@ -40,7 +40,7 @@
 
 ### Prerequisites
 
-- Node.js 22.12+ (CI runs on 22)
+- Node.js 24+ (CI runs on 26)
 - [pnpm](https://pnpm.io) 12
 - A PostgreSQL database
 - A free [TMDB API account](https://www.themoviedb.org/settings/api) (API key and read access token)
